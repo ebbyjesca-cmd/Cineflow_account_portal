@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CineFlow Creator Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>Join the CineFlow Creator Program</h1>
+    </header>
+
+    <main>
+            <h2>Content creator registration</h2>
+        <section id="promo">
+            <h2>Welcome Video</h2>
+            <video width="480" controls poster="poster.jpg">
+                <source src="promo.mp4" type="video/mp4">
+            </video>
+            <br/>
+            <h2>Helpful tips</h2>
+            <audio controls>
+                <source src="tips.m4a" type="audio/mp4">
+            </audio>
+                </section>
+
+        <section id="registration">
+            <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                        <!-- Full Name -->
+                        <label for="fullname">Full Name:</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="John Doe" required><br><br>
+
+                        <!-- Username (alphanumeric only) -->
+                        <label for="username">Username:</label><br>
+                        <input type="text" id="username" name="username" placeholder="john123" pattern="[A-Za-z0-9]+" title="Alphanumeric characters only, no spaces" required><br><br>
+
+                        <!-- Email -->
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required><br><br>
+
+                        <!-- Password -->
+                        <label for="password">Password:</label><br>
+                        <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required><br><br>
+
+                        <!-- Date of Birth -->
+                        <label for="dob">Date of Birth:</label><br>
+                        <input type="date" id="dob" name="dob" max="2008-02-16" required><br><br>
+                    </fieldset>
+
+                <fieldset>
+                    <legend>Channel Details</legend>
+                        <!-- Expected Weekly Upload Volume -->
+                        <label for="uploadVolume">Expected Weekly Upload Volume (0–10 videos):</label><br>
+                        <input type="range" id="uploadVolume" name="uploadVolume" min="0" max="10" step="1"><br><br>
+
+                        <!-- Profile Picture -->
+                        <label for="profilePic">Profile Picture:</label><br>
+                        <input type="file" id="profilePic" name="profilePic" accept=".jpg, .png" required><br><br>
+
+                        <!-- Content Genres -->
+                        <label>Content Genres:</label><br>
+                        <input type="checkbox" id="tech" name="genres" value="Tech" required>
+                        <label for="tech">Tech</label><br>
+
+                        <input type="checkbox" id="lifestyle" name="genres" value="Lifestyle" required>
+                        <label for="lifestyle">Lifestyle</label><br>
+
+                        <input type="checkbox" id="gaming" name="genres" value="Gaming" required>
+                        <label for="gaming">Gaming</label><br><br>
+                    </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit">Register Account</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
